@@ -8,3 +8,8 @@ wheels/
 
 # Virtual environments
 .venv
+
+# Données
+top_influenceurs_2024/
+
+.env
