@@ -11,5 +11,6 @@ wheels/
 
 # Données
 top_influenceurs_2024/
+resultats/
 
 .env
